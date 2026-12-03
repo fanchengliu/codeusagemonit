@@ -109,7 +109,7 @@
 "gemini/gemini-2.5-computer-use-preview-10-2025":{"src":"litellm:gemini/gemini-2.5-computer-use-preview-10-2025","in":1.25,"out":10},
 "gemini/gemini-2.5-flash":{"src":"litellm:gemini/gemini-2.5-flash","in":0.3,"out":2.5,"cr":0.03},
 "gemini/gemini-2.5-flash-lite":{"src":"litellm:gemini/gemini-2.5-flash-lite","in":0.1,"out":0.4,"cr":0.01},
-"gemini/gemini-2.5-pro":{"src":"litellm:gemini/gemini-2.5-pro","in":0.75,"out":3.75,"cr":0.075},
+"gemini/gemini-2.5-pro":{"src":"litellm:gemini/gemini-2.5-pro","in":1.25,"out":10,"cr":0.125},
 "gemini/gemini-2.5-pro-preview-tts":{"src":"litellm:gemini/gemini-2.5-pro-preview-tts","in":1,"out":20,"cr":0.125},
 "gemini/gemini-3-flash-preview":{"src":"litellm:gemini/gemini-3-flash-preview","in":0.5,"out":3,"cr":0.05},
 "gemini/gemini-3.1-flash-lite":{"src":"litellm:gemini/gemini-3.1-flash-lite","in":0.25,"out":1.5,"cr":0.025},
