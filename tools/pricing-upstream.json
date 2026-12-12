@@ -227,6 +227,7 @@
 "gpt-6.2-astra-law":{"src":"litellm:gpt-6.2-astra-law","in":8,"out":40,"cr":0.4,"cw":10},
 "gpt-6.2-sol":{"src":"litellm:gpt-6.2-sol","in":2,"out":10,"cr":0.1,"cw":2.5},
 "gpt-6.2-sol-healthcare":{"src":"litellm:gpt-6.2-sol-healthcare","in":2,"out":10,"cr":0.1,"cw":2.5},
+"gpt-6.3-astra":{"src":"litellm:gpt-6.3-astra","in":8,"out":40,"cr":0.4,"cw":10},
 "gpt-audio":{"src":"litellm:gpt-audio","in":2.5,"out":10},
 "gpt-audio-1.5":{"src":"litellm:gpt-audio-1.5","in":2.5,"out":10},
 "gpt-audio-2025-08-28":{"src":"litellm:gpt-audio-2025-08-28","in":2.5,"out":10},
@@ -363,4 +364,5 @@
 "zai/glm-5.3":{"src":"litellm:zai/glm-5.3","in":1.4,"out":4.4,"cr":0.26,"cw":0},
 "zai/glm-5.3-flash":{"src":"litellm:zai/glm-5.3-flash","in":0.15,"out":0.5,"cr":0.03,"cw":0},
 "zai/glm-5.3-flashx":{"src":"modelsdev:zai","in":0.37,"out":1.25,"cr":0.075,"cw":0},
+"zai/glm-5.4":{"src":"litellm:zai/glm-5.4","in":1.4,"out":4.4,"cr":0.26,"cw":0},
 "zai/glm-5v-turbo":{"src":"modelsdev:zai","in":1.2,"out":4,"cr":0.24,"cw":0}}

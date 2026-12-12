@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-09T14:47Z",
+  "updated": "2026-12-12T16:51Z",
   "unit": "USD per 1M tokens",
   "sources": ["https://github.com/BerriAI/litellm (model_prices_and_context_window.json)","https://models.dev (context tiers)"],
   "models": {
@@ -234,6 +234,7 @@
     "gpt-6.2-astra-law": {"in":8,"out":40,"cr":0.4,"cw":10,"long":{"at":272000,"in":16,"out":60,"cr":0.8,"cw":20}},
     "gpt-6.2-sol": {"in":2,"out":10,"cr":0.1,"cw":2.5,"long":{"at":272000,"in":4,"out":15,"cr":0.2,"cw":5}},
     "gpt-6.2-sol-healthcare": {"in":2,"out":10,"cr":0.1,"cw":2.5,"long":{"at":272000,"in":4,"out":15,"cr":0.2,"cw":5}},
+    "gpt-6.3-astra": {"in":8,"out":40,"cr":0.4,"cw":10,"long":{"at":272000,"in":16,"out":60,"cr":0.8,"cw":20}},
     "gpt-audio": {"in":2.5,"out":10},
     "gpt-audio-1.5": {"in":2.5,"out":10},
     "gpt-audio-2025-08-28": {"in":2.5,"out":10},
@@ -396,6 +397,7 @@
     "zai/glm-5.3": {"in":1.4,"out":4.4,"cr":0.26,"cw":0},
     "zai/glm-5.3-flash": {"in":0.15,"out":0.5,"cr":0.03,"cw":0},
     "zai/glm-5.3-flashx": {"in":0.37,"out":1.25,"cr":0.075,"cw":0},
+    "zai/glm-5.4": {"in":1.4,"out":4.4,"cr":0.26,"cw":0},
     "zai/glm-5v-turbo": {"in":1.2,"out":4,"cr":0.24,"cw":0}
   }
 }
